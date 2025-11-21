@@ -9,5 +9,5 @@ This mini-app helps users discover the perfect gift by swiping through products,
 
 ### 1. Clone this repository
 ```bash
-git clone https://github.com/REBL-ORG/shop-mini-gift-finder.git
-cd shop-mini-gift-finder
+git clone https://github.com/<TU-USUARIO>/<TU-REPO>.git
+cd Shop\ Mini/gift-finder-shop-mini
