@@ -1,0 +1,7 @@
+{
+  "name": "Gift Finder - Shopify Shop Mini",
+  "permissions": [],
+  "scopes": [
+    "product_list:write"
+  ]
+}
